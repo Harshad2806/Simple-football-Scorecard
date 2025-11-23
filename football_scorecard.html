@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Football Scorecard</title>
+        <link rel="stylesheet" href="football_scorecard.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body class="content">
+        <div class="Title">
+            <h1>Live Match Center</h1>
+            <h3>Premier league - Matchday</h3>
+            <img id="pl-logo" src="https://th.bing.com/th/id/R.680700ec7e64eee7a404d7748d872d38?rik=FBui9WRccZNf%2fg&riu=http%3a%2f%2fwww.pngall.com%2fwp-content%2fuploads%2f4%2fPremier-League-Logo.png&ehk=ZGGToq%2bACDS3gdj9vnENGBWCiTIBHMfk5Flilf2CRug%3d&risl=&pid=ImgRaw&r=0" alt="Football Icon">
+        </div>
+
+        <div class="middle">
+
+            <div class="team-score">
+                <div class="team-a">
+                    <h2>Manchester City</h2>
+                    <img src="Man-city-logo.png" alt="Team A Logo" class="team-logo">
+                    <button id="count-1">0</button>
+                    <button onclick="increment_1()">Goal</button>
+            
+                </div>
+            </div>
+       
+            <div class="team-score">
+                <div class="team-b">
+                    <h2>Liverpool</h2>
+                    <img src="liverpool-logo.png" alt="Team B Logo" class="team-logo">
+                    <button id="count-2">0</button>
+                    <button onclick="increment_2()">Goal</button>
+                </div>
+                
+            </div>
+            <button onclick="save()">Match over</button>
+            <p id="Save-el">Match Result : </p>
+        </div>
+
+        <script src="football_scorecard.js"></script>
+
+
+    </body>
+</html>
